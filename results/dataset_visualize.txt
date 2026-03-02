@@ -1,0 +1,33 @@
+════════════════════════════════════════════════════════════════
+📊 FINAL DATASET STATISTICS
+════════════════════════════════════════════════════════════════
+
+✅ Total Samples: 104
+
+📌 Question Type Distribution:
+  • multi-hop-abstract       :  10 (  9%) █░░░░░░░░░░░░░░░░░░
+  • multi-hop-specific       :  28 ( 26%) █████░░░░░░░░░░░░░░
+  • unknown                  :  66 ( 63%) ████████████░░░░░░░
+
+🎨 Question Style Distribution:
+  • compare                  :   9 (  8%) █░░░░░░░░░░░░░░░░░░
+  • multihop                 :  38 ( 36%) ███████░░░░░░░░░░░░
+  • troubleshoot             :  41 ( 39%) ███████░░░░░░░░░░░░
+  • unknown                  :  16 ( 15%) ███░░░░░░░░░░░░░░░░░
+
+⚠️  Difficulty Distribution:
+  • easy                     :  48 ( 46%) █████████░░░░░░░░░░
+  • hard                     :  38 ( 36%) ███████░░░░░░░░░░░░
+  • medium                   :  18 ( 17%) ███░░░░░░░░░░░░░░░░
+
+════════════════════════════════════════════════════════════════
+
+📝 Summary:
+  • Single-hop:  66 (63%)
+  • Multi-hop:   38 (36%)
+    - Abstract:  10 (26%)
+    - Specific:  28 (73%)
+
+📂 Output Files:
+  • Final dataset: gold_dataset_final.jsonl (104 samples)
+  • Stats: results/dataset_visualize.txt

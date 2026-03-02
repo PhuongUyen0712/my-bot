@@ -1,0 +1,23 @@
+input=gold_dataset_reviewed.jsonl
+records=196
+
+overall_question_type=
+  multi-hop-abstract: 38
+  multi-hop-specific: 82
+  unknown: 76
+
+overall_difficulty=
+  easy: 56
+  hard: 120
+  medium: 20
+
+overall_question_style=
+  compare: 12
+  multihop: 120
+  troubleshoot: 46
+  unknown: 18
+
+multihop_records=120
+multihop_question_type=
+  multi-hop-abstract: 38
+  multi-hop-specific: 82

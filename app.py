@@ -1,167 +1,112 @@
-# ==============================================================================
-# APP.PY - Trợ lý Hướng dẫn Tính năng Bài tập - ClassIn
-# ==============================================================================
-import os
-import re
 import io
-import streamlit as st
-import google.generativeai as genai
-import chromadb
-from sentence_transformers import SentenceTransformer
-from PIL import Image
-from dotenv import load_dotenv
+from pathlib import Path
 
-# ==============================================================================
-# PHẦN 1: CẤU HÌNH API KEY
-# ==============================================================================
-load_dotenv() 
-GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
-if not GOOGLE_API_KEY:
-    st.error("Không tìm thấy GOOGLE_API_KEY. Vui lòng set biến môi trường.")
+import streamlit as st
+from PIL import Image
+
+from rag.config import load_settings
+from rag.llm_gemini import GeminiClient
+from rag.pipeline import RagPipeline
+from rag.retrieval import HybridRetriever
+from rag.rerank import CrossEncoderReranker
+from rag.types import PipelineOptions
+
+
+st.set_page_config(layout="wide", page_title="Advanced Multimodal RAG - ClassIn")
+st.title("Advanced Multimodal RAG - ClassIn")
+
+
+@st.cache_resource
+def load_runtime():
+    settings = load_settings()
+    gemini = GeminiClient(settings.google_api_key, settings.gemini_text_model, settings.gemini_vision_model)
+
+    collection = "classin_docs"
+    bm25_path = str(Path(settings.bm25_dir) / f"{collection}_bm25.pkl")
+    retriever = HybridRetriever(
+        chroma_dir=settings.chroma_dir,
+        collection_name=collection,
+        bm25_path=bm25_path,
+        embedding_model_name=settings.embedding_model,
+    )
+    reranker = CrossEncoderReranker(settings.reranker_model)
+    pipe = RagPipeline(gemini=gemini, retriever=retriever, reranker=reranker)
+    return settings, pipe
+
+
+def index_ready(settings) -> bool:
+    chroma_ok = Path(settings.chroma_dir).exists() and any(Path(settings.chroma_dir).glob("**/*"))
+    bm25_ok = Path(settings.bm25_dir).exists() and any(Path(settings.bm25_dir).glob("**/*bm25.pkl"))
+    return chroma_ok and bm25_ok
+
+
+try:
+    settings, pipeline = load_runtime()
+except Exception as e:
+    st.error(f"Runtime init failed: {e}")
     st.stop()
 
-genai.configure(api_key=GOOGLE_API_KEY)
+if not index_ready(settings):
+    st.warning("Chưa có index. Hãy chạy: `python scripts\\build_index.py --pdf_dir documents --strategy vlm`")
+    st.stop()
 
-# ==============================================================================
-# PHẦN 2: TẢI MÔ HÌNH
-# ==============================================================================
-@st.cache_resource
-def load_models():
-    text_model = genai.GenerativeModel('gemini-2.5-flash')
-    vision_model = text_model  # dùng chung flash model cho vision
-    embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
-    return vision_model, text_model, embedding_model
+st.sidebar.success("Index ready")
 
-vision_model, text_model, embedding_model = load_models()
+st.sidebar.header("Pipeline Options")
+alpha = st.sidebar.slider("Hybrid alpha (dense weight)", 0.0, 1.0, 0.5, 0.05)
+use_rerank = st.sidebar.toggle("Use re-ranking (CrossEncoder)", value=True)
+use_visual = st.sidebar.toggle("Use visual matching (CLIP best-effort)", value=True)
+prompting = st.sidebar.selectbox("Prompting", ["cot", "direct"], index=0)
+top_k_dense = st.sidebar.slider("TopK dense", 5, 50, 20, 5)
+top_k_bm25 = st.sidebar.slider("TopK BM25", 5, 50, 20, 5)
+top_k_final = st.sidebar.slider("TopK final", 1, 10, 5, 1)
 
-# ==============================================================================
-# PHẦN 3: THIẾT LẬP KNOWLEDGE BASE
-# ==============================================================================
-client = chromadb.Client()
-collection = client.get_or_create_collection(name="classin_assignment_docs")
+opts = PipelineOptions(
+    hybrid_alpha=alpha,
+    use_rerank=use_rerank,
+    use_visual_match=use_visual,
+    prompting=prompting,
+    top_k_dense=top_k_dense,
+    top_k_bm25=top_k_bm25,
+    top_k_final=top_k_final,
+)
 
-def setup_knowledge_base():
-    doc_dir = "documents"
-    if not os.path.exists(doc_dir):
-        return False
-
-    client.delete_collection(name="classin_assignment_docs")
-    global collection
-    collection = client.get_or_create_collection(name="classin_assignment_docs")
-
-    for filename in os.listdir(doc_dir):
-        if filename.endswith(".md"):
-            filepath = os.path.join(doc_dir, filename)
-            with open(filepath, 'r', encoding='utf-8') as f:
-                full_content = f.read()
-
-            # bỏ hình trong docs
-            content_without_images = re.sub(r'!\[.*?\]\(.*?\)', '', full_content)
-            chunks = content_without_images.split('\n# ')
-            processed_chunks = []
-            if chunks:
-                processed_chunks.append(chunks[0])
-                for chunk in chunks[1:]:
-                    processed_chunks.append('# ' + chunk)
-
-            chunk_id_counter = 0
-            for chunk in processed_chunks:
-                if len(chunk.strip()) > 100:
-                    embedding = embedding_model.encode(chunk).tolist()
-                    chunk_id = f"{filename}_chunk_{chunk_id_counter}"
-                    collection.add(
-                        embeddings=[embedding],
-                        documents=[chunk],
-                        ids=[chunk_id]
-                    )
-                    chunk_id_counter += 1
-    return True
-
-knowledge_base_ready = setup_knowledge_base()
-
-# ==============================================================================
-# PHẦN 4: HÀM HỖ TRỢ
-# ==============================================================================
-@st.cache_data(show_spinner="🤖 Đang phân tích ảnh...")
-def get_image_description(image_bytes):
-    # convert bytes → PIL → gửi cho model
-    image = Image.open(io.BytesIO(image_bytes))
-    prompt = "Phân tích giao diện người dùng (UI) này và mô tả chi tiết các thành phần, nút bấm, menu, văn bản hiển thị."
-    response = vision_model.generate_content([prompt, image])
-    return response.text
-
-def retrieve_relevant_documents(query, n_results=3):
-    query_embedding = embedding_model.encode(query).tolist()
-    results = collection.query(
-        query_embeddings=[query_embedding],
-        n_results=n_results
-    )
-    return results['documents'][0]
-
-def generate_user_guide(user_question, image_bytes):
-    image_description = get_image_description(image_bytes)
-    augmented_query = f"Câu hỏi: {user_question}\nMô tả màn hình: {image_description}"
-    relevant_docs = retrieve_relevant_documents(augmented_query)
-    context_from_docs = "\n\n---\n\n".join(relevant_docs)
-
-    final_prompt = f"""
-    Bạn là trợ lý ảo chuyên về ứng dụng ClassIn.
-    Hãy tạo hướng dẫn sử dụng chi tiết theo từng bước để trả lời câu hỏi của người dùng.
-
-    **Câu hỏi người dùng:** {user_question}
-    **Mô tả màn hình hiện tại:** {image_description}
-    **Tài liệu tham khảo:** {context_from_docs}
-    """
-
-    response = text_model.generate_content(final_prompt)
-    return response.text, image_description, context_from_docs
-
-# ==============================================================================
-# PHẦN 5: GIAO DIỆN STREAMLIT
-# ==============================================================================
-st.set_page_config(layout="wide", page_title="Trợ lý Hướng dẫn ClassIn")
-st.title("🤖 Trợ lý Hướng dẫn Tính năng Bài tập - ClassIn")
-
-if knowledge_base_ready:
-    st.sidebar.success("✅ Knowledge base đã sẵn sàng")
-else:
-    st.sidebar.error("🚨 Knowledge base chưa được nạp")
-
-col1, col2 = st.columns([0.4, 0.6])
-
+col1, col2 = st.columns([0.45, 0.55])
 with col1:
-    st.header("Yêu cầu của bạn")
-    sample_questions = [
-        "Làm thế nào để dùng AI giúp tôi viết?",
-        "Hướng dẫn cách cài đặt nâng cao cho bài tập.",
-        "Làm sao để xem lại bài làm của học sinh?",
-        "AI có thể giúp tôi chấm bài như thế nào?"
-    ]
-    user_question = st.selectbox("Chọn câu hỏi mẫu:", sample_questions, index=0)
-    user_question_custom = st.text_input("Hoặc nhập câu hỏi của bạn:", "")
-    if user_question_custom:
-        user_question = user_question_custom
-
-    uploaded_file = st.file_uploader("Tải ảnh màn hình", type=["png", "jpg", "jpeg"])
-    image_bytes = None
-    if uploaded_file:
-        image_bytes = uploaded_file.getvalue()
-        st.image(Image.open(io.BytesIO(image_bytes)), caption="Ảnh bạn đã tải", use_column_width=True)
+    st.header("Input")
+    question = st.text_area("Câu hỏi", height=120, placeholder="Ví dụ: Làm sao tạo bài tập và giao cho lớp?")
+    uploaded = st.file_uploader("Ảnh screenshot UI hiện tại", type=["png", "jpg", "jpeg"])
+    screenshot_bytes = None
+    if uploaded:
+        screenshot_bytes = uploaded.getvalue()
+        st.image(Image.open(io.BytesIO(screenshot_bytes)), caption="Screenshot", use_container_width=True)
 
 with col2:
-    st.header("Hướng dẫn từ AI")
-    if st.button("🚀 Tạo Hướng dẫn", use_container_width=True):
-        if image_bytes and user_question:
-            with st.spinner("⏳ Đang xử lý..."):
-                try:
-                    guide, img_desc, docs = generate_user_guide(user_question, image_bytes)
-                    st.subheader("✅ Hướng dẫn chi tiết")
-                    st.markdown(guide)
-
-                    with st.expander("🔍 Debug"):
-                        st.text_area("Mô tả ảnh", img_desc, height=150)
-                        st.text_area("Docs tham khảo", docs, height=200)
-                except Exception as e:
-                    st.error(f"Đã xảy ra lỗi: {e}")
+    st.header("Answer")
+    if st.button("Run", use_container_width=True):
+        if not question.strip() or not screenshot_bytes:
+            st.error("Cần nhập câu hỏi và upload screenshot.")
         else:
-            st.error("⚠️ Vui lòng nhập câu hỏi và tải ảnh.")
+            with st.spinner("Running multimodal RAG..."):
+                out = pipeline.run(question=question.strip(), screenshot_bytes=screenshot_bytes, options=opts)
+            st.subheader("Kết quả")
+            st.markdown(out["answer"])
+
+            with st.expander("Debug"):
+                st.text_area("Augmented query", out["augmented_query"], height=120)
+                st.text_area("UI raw", out["ui_raw"], height=180)
+
+                st.write("Top chunks")
+                for c in out["chunks"]:
+                    src = c.metadata.get("source_pdf")
+                    page = c.metadata.get("page")
+                    st.markdown(f"**{c.chunk_id}** | score={c.score:.4f} | page={page} | {src}")
+                    st.caption(c.text[:500] + ("..." if len(c.text) > 500 else ""))
+                    if c.image_paths:
+                        show_imgs = c.image_paths[:2]
+                        cols = st.columns(len(show_imgs))
+                        for i, p in enumerate(show_imgs):
+                            try:
+                                cols[i].image(Image.open(p), caption=Path(p).name, use_container_width=True)
+                            except Exception:
+                                cols[i].write(p)

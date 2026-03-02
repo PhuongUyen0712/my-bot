@@ -1,0 +1,123 @@
+{
+  "input": "gold_dataset_final_merged.jsonl",
+  "output": "gold_dataset_final.jsonl",
+  "threshold": 0.9,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "before": 120,
+  "after": 104,
+  "removed": 16,
+  "removed_pairs": [
+    {
+      "keep_index": 4,
+      "remove_index": 6,
+      "keep_id": "auto_013",
+      "remove_id": "auto_017",
+      "cosine": 0.911662
+    },
+    {
+      "keep_index": 4,
+      "remove_index": 68,
+      "keep_id": "auto_013",
+      "remove_id": "auto_121",
+      "cosine": 0.912106
+    },
+    {
+      "keep_index": 22,
+      "remove_index": 63,
+      "keep_id": "auto_040",
+      "remove_id": "auto_114",
+      "cosine": 0.924816
+    },
+    {
+      "keep_index": 22,
+      "remove_index": 98,
+      "keep_id": "auto_040",
+      "remove_id": "auto_161",
+      "cosine": 0.900832
+    },
+    {
+      "keep_index": 23,
+      "remove_index": 56,
+      "keep_id": "auto_041",
+      "remove_id": "auto_103",
+      "cosine": 0.916882
+    },
+    {
+      "keep_index": 29,
+      "remove_index": 101,
+      "keep_id": "auto_047",
+      "remove_id": "auto_164",
+      "cosine": 0.944174
+    },
+    {
+      "keep_index": 29,
+      "remove_index": 112,
+      "keep_id": "auto_047",
+      "remove_id": "auto_174",
+      "cosine": 0.911796
+    },
+    {
+      "keep_index": 29,
+      "remove_index": 118,
+      "keep_id": "auto_047",
+      "remove_id": "auto_180",
+      "cosine": 0.90598
+    },
+    {
+      "keep_index": 71,
+      "remove_index": 107,
+      "keep_id": "auto_125",
+      "remove_id": "auto_169",
+      "cosine": 0.912719
+    },
+    {
+      "keep_index": 71,
+      "remove_index": 115,
+      "keep_id": "auto_125",
+      "remove_id": "auto_177",
+      "cosine": 0.914005
+    },
+    {
+      "keep_index": 72,
+      "remove_index": 73,
+      "keep_id": "auto_126",
+      "remove_id": "auto_127",
+      "cosine": 0.932729
+    },
+    {
+      "keep_index": 77,
+      "remove_index": 94,
+      "keep_id": "auto_135",
+      "remove_id": "auto_156",
+      "cosine": 0.90506
+    },
+    {
+      "keep_index": 80,
+      "remove_index": 119,
+      "keep_id": "auto_140",
+      "remove_id": "auto_181",
+      "cosine": 0.906264
+    },
+    {
+      "keep_index": 82,
+      "remove_index": 84,
+      "keep_id": "auto_142",
+      "remove_id": "auto_144",
+      "cosine": 0.909362
+    },
+    {
+      "keep_index": 86,
+      "remove_index": 89,
+      "keep_id": "auto_145",
+      "remove_id": "auto_148",
+      "cosine": 0.921367
+    },
+    {
+      "keep_index": 106,
+      "remove_index": 114,
+      "keep_id": "auto_168",
+      "remove_id": "auto_176",
+      "cosine": 0.914097
+    }
+  ]
+}

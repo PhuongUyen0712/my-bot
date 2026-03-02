@@ -1,0 +1,21 @@
+input=gold_dataset_reviewed.jsonl
+total_records=196
+multihop_records=120
+qualified=82
+rejected=38
+
+multihop_by_type=
+  multi-hop-abstract: 38  ██████████░░░░░░░░░░░░░░░░░░░░  31%
+  multi-hop-specific: 82  ████████████████████░░░░░░░░░░  68%
+
+qualified_by_type=
+  multi-hop-abstract: 11  ████░░░░░░░░░░░░░░░░░░░░░░░░░░  13%
+  multi-hop-specific: 71  ██████████████████████████░░░░  86%
+
+top_rejection_reasons=
+  Too few steps (0): 19
+  Too few steps (2): 9
+  Too few steps (3): 6
+  Too few steps (4): 2
+  Too few steps (5): 1
+  Too few steps (7): 1
