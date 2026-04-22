@@ -1,0 +1,51 @@
+slot_id,role,category,difficulty,question_type,source_pdf,source_pages,reasoning
+stu_hyb_001,student,entry-point,easy,navigation,ClassIn-Student-Handbook.pdf,[],Multiple entry points to access feature; screenshot shows current interface context
+stu_hyb_002,student,entry-point,easy,navigation,ClassIn-Student-Handbook.pdf,[],Multiple entry points to access feature; screenshot shows current interface context
+stu_hyb_003,student,entry-point,medium,navigation,ClassIn-Student-Handbook.pdf,[],Multiple entry points to access feature; screenshot shows current interface context
+stu_hyb_004,student,entry-point,medium,how_to,ClassIn-Student-Handbook.pdf,[],Multiple entry points to access feature; screenshot shows current interface context
+stu_hyb_005,student,entry-point,medium,state_recognition,ClassIn-Student-Handbook.pdf,[],Multiple entry points to access feature; screenshot shows current interface context
+stu_hyb_006,student,entry-point,hard,comparison,ClassIn-Student-Handbook.pdf,[],Multiple entry points to access feature; screenshot shows current interface context
+stu_hyb_007,student,state-toolbar,easy,state_recognition,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_008,student,state-toolbar,easy,how_to,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_009,student,state-toolbar,medium,how_to,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_010,student,state-toolbar,medium,state_recognition,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_011,student,state-toolbar,medium,constraint_rule,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_012,student,state-toolbar,hard,how_to,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_013,student,state-toolbar,hard,troubleshooting,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_014,student,state-toolbar,hard,state_recognition,ClassIn-Student-Handbook.pdf,[],Toolbar state or permission changes based on class status; screenshot shows visible controls
+stu_hyb_015,student,sidebar-feature,easy,navigation,ClassIn-Student-Handbook.pdf,[],Multiple AI or feature options in sidebar; screenshot clarifies which is active or needed
+stu_hyb_016,student,sidebar-feature,medium,how_to,ClassIn-Student-Handbook.pdf,[],Multiple AI or feature options in sidebar; screenshot clarifies which is active or needed
+stu_hyb_017,student,sidebar-feature,medium,state_recognition,ClassIn-Student-Handbook.pdf,[],Multiple AI or feature options in sidebar; screenshot clarifies which is active or needed
+stu_hyb_018,student,sidebar-feature,hard,comparison,ClassIn-Student-Handbook.pdf,[],Multiple AI or feature options in sidebar; screenshot clarifies which is active or needed
+stu_hyb_019,student,settings-nav,medium,navigation,ClassIn-Student-Handbook.pdf,[],Navigation to settings or class sections from visible UI; screenshot shows current context
+stu_hyb_020,student,settings-nav,hard,how_to,ClassIn-Student-Handbook.pdf,[],Navigation to settings or class sections from visible UI; screenshot shows current context
+tch_hyb_001,teacher,create-modal,easy,how_to,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_002,teacher,create-modal,easy,navigation,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_003,teacher,create-modal,easy,how_to,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_004,teacher,create-modal,medium,how_to,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_005,teacher,create-modal,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_006,teacher,create-modal,medium,constraint_rule,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_007,teacher,create-modal,hard,how_to,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_008,teacher,create-modal,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[],Modal with multiple actions (Post/Save/Discard); screenshot shows visible buttons and current modal state
+tch_hyb_009,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_010,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_011,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_012,teacher,toolbox,easy,how_to,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_013,teacher,toolbox,medium,how_to,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_014,teacher,toolbox,medium,how_to,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_015,teacher,toolbox,medium,how_to,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_016,teacher,toolbox,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_017,teacher,toolbox,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_018,teacher,toolbox,hard,comparison,ClassIn-Teacher-Handbook.pdf,[],Multiple tools in right-side toolbox; screenshot shows which tools are available and current state
+tch_hyb_019,teacher,settings-modes,easy,how_to,ClassIn-Teacher-Handbook.pdf,[],Multiple settings options or sharing modes; screenshot shows current UI state and available choices
+tch_hyb_020,teacher,settings-modes,medium,navigation,ClassIn-Teacher-Handbook.pdf,[],Multiple settings options or sharing modes; screenshot shows current UI state and available choices
+tch_hyb_021,teacher,settings-modes,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,[],Multiple settings options or sharing modes; screenshot shows current UI state and available choices
+tch_hyb_022,teacher,settings-modes,medium,how_to,ClassIn-Teacher-Handbook.pdf,[],Multiple settings options or sharing modes; screenshot shows current UI state and available choices
+tch_hyb_023,teacher,settings-modes,hard,comparison,ClassIn-Teacher-Handbook.pdf,[],Multiple settings options or sharing modes; screenshot shows current UI state and available choices
+tch_hyb_024,teacher,settings-modes,hard,constraint_rule,ClassIn-Teacher-Handbook.pdf,[],Multiple settings options or sharing modes; screenshot shows current UI state and available choices
+tch_hyb_025,teacher,role-state,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,[],Visible UI state reveals permission or capability level; screenshot helps diagnose current role/state
+tch_hyb_026,teacher,role-state,hard,role_permission,ClassIn-Teacher-Handbook.pdf,[],Visible UI state reveals permission or capability level; screenshot helps diagnose current role/state
+tch_hyb_027,teacher,role-state,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[],Visible UI state reveals permission or capability level; screenshot helps diagnose current role/state
+tch_hyb_028,teacher,platform-limit,medium,constraint_rule,ClassIn-Teacher-Handbook.pdf,[],Feature availability depends on platform/device context; screenshot provides platform/UI clues
+tch_hyb_029,teacher,platform-limit,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[],Feature availability depends on platform/device context; screenshot provides platform/UI clues
+tch_hyb_030,teacher,platform-limit,hard,comparison,ClassIn-Teacher-Handbook.pdf,[],Feature availability depends on platform/device context; screenshot provides platform/UI clues

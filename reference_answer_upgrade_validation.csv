@@ -1,0 +1,12 @@
+﻿check_name,status,details
+hybrid_ui_total_50_unchanged,PASS,count=50
+td_student_18_total_unchanged,PASS,count=18
+non_reference_fields_unchanged_hybrid_ui,PASS,Only reference_answer updated
+non_reference_fields_unchanged_td_student_18,PASS,Only reference_answer_seed updated
+vietnamese_reference_answers_check,PASS,All answers are Vietnamese with allowed feature labels
+max_length_guardrail_check,PASS,max_chars=146; limit=220
+unsupported_inference_check,PASS,speculative_phrase_hits=0
+generic_wording_check,PASS,generic_hits=0
+duplicate_reference_answer_exact_check,PASS,duplicate_exact=0
+hybrid_ui_answers_include_more_precision_check,PASS,precision_keyword_rows=40/50
+td_answers_concise_but_complete_check,PASS,All TD answers are concise (<=2 short sentences) and contain complete core facts

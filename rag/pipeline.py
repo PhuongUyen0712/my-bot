@@ -7,7 +7,7 @@ from .generation import answer_question
 from .llm_gemini import GeminiClient
 from .retrieval import HybridRetriever
 from .rerank import CrossEncoderReranker
-from .types import PipelineOptions, RetrievedChunk
+from .types import PipelineOptions, RetrievedChunk, UISignal
 from .vision import parse_ui_screenshot
 from .visual_match import visual_rerank_by_images
 
@@ -19,7 +19,10 @@ class RagPipeline:
     reranker: Optional[CrossEncoderReranker] = None
 
     def run(self, question: str, screenshot_bytes: bytes, options: PipelineOptions) -> Dict[str, Any]:
-        ui_signal, ui_raw = parse_ui_screenshot(self.gemini, screenshot_bytes)
+        if options.use_vision_analysis:
+            ui_signal, ui_raw = parse_ui_screenshot(self.gemini, screenshot_bytes)
+        else:
+            ui_signal, ui_raw = UISignal(), ""
 
         # Metadata filter (best-effort)
         where = None
@@ -29,21 +32,25 @@ class RagPipeline:
 
         # Query augmentation
         ui_terms = []
-        if ui_signal.screen_title:
-            ui_terms.append(f"screen: {ui_signal.screen_title}")
-        if ui_signal.module_guess:
-            ui_terms.append(f"module: {ui_signal.module_guess}")
-        if ui_signal.buttons:
-            ui_terms.append("buttons: " + ", ".join(ui_signal.buttons[:10]))
-        if ui_signal.menu_items:
-            ui_terms.append("menus: " + ", ".join(ui_signal.menu_items[:10]))
+        if options.use_query_augmentation:
+            if ui_signal.screen_title:
+                ui_terms.append(f"screen: {ui_signal.screen_title}")
+            if ui_signal.module_guess:
+                ui_terms.append(f"module: {ui_signal.module_guess}")
+            if ui_signal.buttons:
+                ui_terms.append("buttons: " + ", ".join(ui_signal.buttons[:10]))
+            if ui_signal.menu_items:
+                ui_terms.append("menus: " + ", ".join(ui_signal.menu_items[:10]))
 
         augmented_query = question
         if ui_terms:
             augmented_query = question + "\n" + "\n".join(ui_terms)
 
         # Query decomposition (for complex questions)
-        sub_questions = self.gemini.decompose_query(question)
+        if options.use_query_decomposition:
+            sub_questions = self.gemini.decompose_query(question)
+        else:
+            sub_questions = [question]
 
         # Hybrid retrieval (merge candidates from sub-questions)
         candidate_map: Dict[str, RetrievedChunk] = {}

@@ -1,0 +1,6 @@
+﻿,elapsed_time,elapsed_time,elapsed_time,elapsed_time,num_chunks_retrieved
+,mean,std,min,max,mean
+experiment,,,,,
+baseline_llm_only,28.7826,7.7433,17.8976,56.1597,0.0
+baseline_rag_text_only,13.3556,5.3111,7.0845,32.4097,5.0
+proposed_full,39.4678,7.7047,25.3988,74.016,5.0

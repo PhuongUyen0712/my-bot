@@ -1,0 +1,89 @@
+experiment,id,user_input,retrieved_contexts,response,reference,answer_correctness,answer_correctness_status,faithfulness,faithfulness_status,answer_relevancy,answer_relevancy_status,context_precision,context_precision_status
+baseline_llm_only,auto_007,"Sau khi hoàn tất thiết lập, tôi muốn lưu công việc của mình dưới dạng bản nháp để chỉnh sửa và sử dụng sau. Tôi cần thực hiện những bước nào?",[],"Chào bạn,
+
+Để lưu công việc của bạn dưới dạng bản nháp sau khi đã hoàn tất thiết lập buổi học, bạn cần thực hiện các bước sau:
+
+**Các bước để lưu buổi học dưới dạng bản nháp:**
+
+1.  **Kiểm tra màn hình:** Đảm bảo rằng bạn đang ở màn hình ""Tạo buổi học mới"" và đã hoàn tất các thông tin cần thiết (như học viên, giáo viên, chương trình, v.v.).
+2.  **Tìm nút ""Lưu nháp"":** Tại cuối màn hình, bạn sẽ thấy một loạt các nút chức năng. Hãy tìm nút có nhãn **""Lưu nháp""**.
+3.  **Nhấn vào nút ""Lưu nháp"":** Nhấn vào nút này. Hệ thống ClassIn sẽ lưu lại tất cả các thiết lập của buổi học bạn vừa tạo dưới dạng bản nháp.
+
+Sau khi lưu, bạn có thể tìm lại bản nháp này trong phần Quản lý buổi học (hoặc khu vực tương tự) để tiếp tục chỉnh sửa hoặc đăng tải sau.","Để lưu công việc của bạn dưới dạng bản nháp sau khi hoàn tất thiết lập, bạn hãy thực hiện các bước sau:
+1. Đảm bảo rằng bạn đã hoàn tất tất cả các thiết lập cần thiết cho công việc của mình.
+2. Trên giao diện, tìm và xem xét các tùy chọn hành động được cung cấp sau khi quá trình thiết lập hoàn tất.
+3. Để đảm bảo bạn có thể tiếp tục chỉnh sửa và sử dụng công việc này sau, hãy tìm và chọn tùy chọn có tên ""Lưu nháp"" (Save as draft).
+4. Nhấp vào nút hoặc tùy chọn ""Lưu nháp"" (Save as draft) để xác nhận việc lưu trữ.
+5. Hệ thống sẽ lưu công việc của bạn dưới dạng bản nháp, cho phép bạn quay lại chỉnh sửa hoặc sử dụng nó vào một thời điểm khác.",,SKIPPED,1.0,DONE,0.007306377541864137,DONE,0.0,DONE
+baseline_llm_only,auto_009,"Khi tạo bài tập, làm thế nào để thiết lập các cài đặt nâng cao như cho phép nộp bù hoặc cho phép học sinh xem bài làm của nhau?",[],"Chào bạn,
+
+Dựa trên phân tích các yếu tố UI hiện tại bạn đã cung cấp cho màn hình ""Tạo bài tập mới"" trong ClassIn, tôi xin trả lời câu hỏi của bạn như sau:
+
+Dựa vào thông tin UI được cung cấp, **tôi không tìm thấy rõ ràng các tùy chọn để thiết lập cài đặt nâng cao như ""cho phép nộp bù"" hoặc ""cho phép học sinh xem bài làm của nhau"" trực tiếp trên màn hình này.**
+
+**Giải thích cụ thể:**
+
+1.  **Thiết lập ""cho phép nộp bù"":**
+    *   Màn hình hiển thị các tùy chọn liên quan đến thời gian như ""Thời gian bắt đầu"" (có thể thiết lập ngày giờ cụ thể) và nút ""Không có thời hạn"".
+    *   Tuy nhiên, không có nút, menu, hoặc văn bản nào cho phép bạn định rõ một hạn chót nộp bài, và sau đó tùy chọn cho phép hoặc không cho phép học sinh nộp bài sau hạn chót đó (""nộp bù"").
+
+2.  **Thiết lập ""cho phép học sinh xem bài làm của nhau"":**
+    *   Trên các yếu tố UI được liệt kê (nút, menu, văn bản hiển thị), không có bất kỳ tùy chọn nào liên quan đến việc quản lý quyền xem bài làm của học sinh này đối với bài làm của học sinh khác (ví dụ: ""chế độ xem bạn bè"", ""đánh giá chéo"", hoặc ""chia sẻ bài làm"").
+
+**Kết luận và Hướng dẫn thêm (nếu có):**
+
+Vì vậy, dựa vào dữ liệu UI bạn cung cấp, không thể hướng dẫn từng bước để thiết lập hai cài đặt nâng cao này trên màn hình hiện tại.
+
+**Có thể các tùy chọn này:**
+*   Nằm trong một phần ""Cài đặt nâng cao"" hoặc ""Tùy chọn khác"" (Advanced Settings / More Options) mà không hiển thị trong danh sách UI bạn cung cấp.
+*   Xuất hiện trên một màn hình khác sau khi bạn đã tạo và ""Đăng"" bài tập, trong phần quản lý chi tiết bài tập.
+*   Hoặc chúng chưa được triển khai hoặc hiển thị công khai trên phiên bản UI mà bạn đang tham khảo.
+
+Nếu bạn có thể cung cấp thêm hình ảnh hoặc mô tả chi tiết hơn về bất kỳ phần ""Cài đặt nâng cao"" hoặc ""Tùy chọn"" nào trên màn hình, tôi có thể hỗ trợ tốt hơn.","Để thiết lập các cài đặt nâng cao cho bài tập, bạn thực hiện theo các bước sau:
+1.  Sau khi đã chọn lớp và chương cho bài tập, điều hướng đến mục ""Cài đặt nâng cao (Advanced Settings)"".
+2.  Để cho phép học sinh xem bài làm và thành tích của nhau, tích chọn tùy chọn ""Allow students to view each other’s works and grades"".
+3.  Để cho phép nộp bù sau khi đã qua hạn nộp bài, tích chọn tùy chọn ""Allow late submissions after activity ends"".
+4.  Để cho phép những học sinh mới vào lớp nộp, tích chọn tùy chọn ""Allow new students to submit"".
+5.  Để cho phép học sinh tải tệp đính kèm, tích chọn tùy chọn ""Allow students to download attachments"".",,SKIPPED,0.0,DONE,0.0,DONE,0.0,DONE
+baseline_llm_only,auto_011,Làm cách nào để đổi mật khẩu cho tài khoản Classin đã đăng ký bằng email?,[],"Chào bạn,
+
+Dựa trên phân tích giao diện người dùng (UI) bạn cung cấp, đây là cách bạn có thể đổi mật khẩu cho tài khoản ClassIn đã đăng ký bằng email.
+
+Lưu ý quan trọng về UI hiện tại: Giao diện bạn cung cấp là màn hình ""Đặt lại mật khẩu"". Tuy nhiên, nó không hiển thị trường để bạn nhập địa chỉ email của mình. Thông thường, bước này sẽ diễn ra *trước* khi bạn đến màn hình yêu cầu mã xác minh. Vì vậy, tôi sẽ hướng dẫn bạn giả định rằng bạn đã (hoặc sẽ) cung cấp email của mình ở một bước trước đó để ClassIn biết tài khoản nào cần đặt lại mật khẩu.
+
+**Các bước để đổi mật khẩu (đặt lại mật khẩu) cho tài khoản ClassIn của bạn:**
+
+1.  **Tìm chức năng ""Quên mật khẩu"" (Forgot Password):**
+    *   Đầu tiên, bạn cần truy cập màn hình đăng nhập của ứng dụng ClassIn.
+    *   Trên màn hình đăng nhập, hãy tìm và nhấn vào tùy chọn có nội dung tương tự như **""Quên mật khẩu?""** (Forgot Password?) hoặc **""Đặt lại mật khẩu""** (Reset Password).
+
+2.  **Nhập địa chỉ email của bạn:**
+    *   Sau khi nhấn ""Quên mật khẩu"", bạn sẽ được đưa đến một màn hình yêu cầu nhập thông tin tài khoản để xác định.
+    *   Vì tài khoản của bạn đăng ký bằng email, hãy **nhập địa chỉ email mà bạn đã dùng để đăng ký tài khoản ClassIn** vào trường tương ứng (màn hình này không hiển thị trong mô tả UI bạn cung cấp, nhưng đây là một bước logic cần thiết).
+
+3.  **Yêu cầu mã xác minh:**
+    *   Sau khi nhập email, hãy tìm và nhấn vào nút **""Lấy mã""** (Get code).
+    *   Hệ thống ClassIn sẽ gửi một mã xác minh gồm các chữ số hoặc chữ cái đến địa chỉ email bạn đã cung cấp.
+    *   *(Mặc dù có hiển thị '+84' (mã quốc gia) trên màn hình bạn cung cấp, nhưng nếu tài khoản của bạn đăng ký bằng email, mã xác minh sẽ được gửi đến email đó chứ không phải số điện thoại. Hãy chú ý hướng dẫn trên màn hình về nơi mã sẽ được gửi).*
+
+4.  **Nhập mã xác minh:**
+    *   Kiểm tra hộp thư đến của email bạn đã đăng ký ClassIn để lấy mã.
+    *   Quay lại ứng dụng ClassIn và nhập mã xác minh mà bạn nhận được vào trường **""Nhập mã xác minh""** trên màn hình hiện tại.
+
+5.  **Đặt mật khẩu mới:**
+    *   Sau khi nhập mã xác minh hợp lệ, bạn sẽ thấy một trường để nhập mật khẩu mới của mình.
+    *   **Nhập mật khẩu mới** mà bạn muốn sử dụng.
+    *   **Lưu ý:** Dựa trên UI, ""Mật khẩu mới phải từ 6-12 ký tự, bao gồm chữ v..."". (Lưu ý: phần ""bao gồm chữ v..."" có vẻ chưa hoàn chỉnh trong mô tả UI của bạn. Hãy tuân thủ đầy đủ quy tắc hiển thị trên ứng dụng, ví dụ: bao gồm chữ cái viết hoa, chữ thường, số, ký tự đặc biệt nếu có).
+
+6.  **Xác nhận mật khẩu mới:**
+    *   Sau khi đã nhập mật khẩu mới, hãy nhấn vào nút **""Xác nhận""**.
+
+Sau khi hoàn tất các bước trên, mật khẩu tài khoản ClassIn của bạn sẽ được đổi thành công. Bạn có thể sử dụng mật khẩu mới này để đăng nhập vào ứng dụng.
+
+**Tóm lại, các bước chính dựa trên UI bạn cung cấp là:** Lấy mã xác minh -> Nhập mã xác minh -> Đặt mật khẩu mới -> Xác nhận. Tuy nhiên, bước quan trọng nhất là bạn cần *nhập email để yêu cầu mã xác minh* ở một màn hình trước đó mà UI hiện tại của bạn không hiển thị.","Để đổi mật khẩu cho tài khoản Classin đã đăng ký bằng email, bạn thực hiện theo các bước sau:
+1. Nhập địa chỉ email đã đăng ký cho tài khoản cần đổi mật khẩu.
+2. Nhấn nút ""Lấy mã"" (Get Code).
+3. Kiểm tra hộp thư email của bạn để nhận mã xác minh do Classin gửi.
+4. Nhập mã xác minh vừa nhận được vào ô ""Nhập mã xác minh"" (Enter verification code).
+5. Tại ô ""Nhập mật khẩu mới"" (New password), nhập mật khẩu mới của bạn. Lưu ý: Mật khẩu phải đảm bảo độ dài từ 6-20 ký tự.
+6. Nhấn nút ""Xác nhận"" (OK) để hoàn tất việc thay đổi mật khẩu.",,SKIPPED,0.8181818181818182,DONE,0.20983536308387493,DONE,0.0,DONE

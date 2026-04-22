@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run dataset71 backfill",
+			"type": "shell",
+			"command": "\"e:/o g/Cao học/Master/Tốt nghiệp/my-bot/.venv/Scripts/python.exe\" scripts/tmp_backfill_dataset71.py",
+			"isBackground": false
+		},
+		{
+			"label": "Run dataset71 backfill ps",
+			"type": "shell",
+			"command": "& \"e:/o g/Cao học/Master/Tốt nghiệp/my-bot/.venv/Scripts/python.exe\" scripts/tmp_backfill_dataset71.py",
+			"isBackground": false
+		},
+		{
+			"label": "Run dataset71 backfill ps2",
+			"type": "shell",
+			"command": "& 'e:/o g/Cao học/Master/Tốt nghiệp/my-bot/.venv/Scripts/python.exe' scripts/tmp_backfill_dataset71.py",
+			"isBackground": false
+		}
+	]
+}

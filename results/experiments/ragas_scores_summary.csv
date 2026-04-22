@@ -1,0 +1,4 @@
+experiment,count,answer_relevancy_mean,answer_relevancy_std,answer_relevancy_min,answer_relevancy_max,context_precision_mean,context_precision_std,context_precision_min,context_precision_max
+baseline_llm_only,104,0.1092391681438983,0.12150556743021107,-0.0014995654621929137,0.49348807968039,0.0,0.0,0.0,0.0
+baseline_rag_text_only,104,0.1497016347781951,0.13002089622512827,0.0,0.33360659479311194,,,,
+proposed_full,104,0.09483027602899187,0.1217533716997827,0.008737641267749232,0.1809229107902345,,,,

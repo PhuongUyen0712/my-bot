@@ -1,0 +1,16 @@
+check_name,status,details
+total_rows,PASS,"rows=18, expected=18"
+planned_id_range_complete,PASS,"actual=stu_txt_001,stu_txt_002,stu_txt_003,stu_txt_004,stu_txt_005,stu_txt_006,stu_txt_007,stu_txt_008,stu_txt_009,stu_txt_010,stu_txt_011,stu_txt_012,stu_txt_013,stu_txt_014,stu_txt_015,stu_txt_016,stu_txt_017,stu_txt_018"
+unique_planned_ids,PASS,unique=18
+unchanged_non_target_rows_check,PASS,15 non-target rows unchanged: True
+role_all_student,PASS,distinct_roles=['student']
+context_type_all_text_dominant,PASS,distinct_context=['text_dominant']
+difficulty_distribution_unchanged,PASS,"actual={'easy': 8, 'medium': 7, 'hard': 3}, expected={'easy': 8, 'medium': 7, 'hard': 3}"
+question_type_distribution_unchanged,PASS,"actual={'how_to': 7, 'navigation': 4, 'troubleshooting': 3, 'comparison': 1, 'constraint_rule': 1, 'role_permission': 2, 'state_recognition': 0}, expected={'how_to': 7, 'navigation': 4, 'troubleshooting': 3, 'comparison': 1, 'constraint_rule': 1, 'role_permission': 2, 'state_recognition': 0}"
+source_pdf_all_student_handbook,PASS,distinct=['ClassIn-Student-Handbook.pdf']
+vietnamese_question_seed_check,PASS,all question_seed contain Vietnamese diacritics
+vietnamese_reference_answer_seed_check,PASS,all reference_answer_seed contain Vietnamese diacritics
+target_patch_rows_fixed_check,PASS,"stu_txt_014: mobile scope clarified; stu_txt_016: behavioral inference removed, factual comparison; stu_txt_015: before-permission state support refined"
+obvious_page_seed_mismatch_check,PASS,Manual review: patched rows now align with handbook pages
+duplicate_broad_intent_check,PASS,unique_questions=18/18
+overlap_risk_check,PASS,"distinct=['low', 'medium']"

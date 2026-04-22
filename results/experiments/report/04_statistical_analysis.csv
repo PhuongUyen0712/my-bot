@@ -1,0 +1,4 @@
+Metric,F-Statistic,P-Value,Significant
+Context Recall,7665.87232621011,4.850793338826883e-264,Yes
+Answer Similarity,5.154165299026941,0.006282052579017199,Yes
+Context Precision,inf,0.0,Yes

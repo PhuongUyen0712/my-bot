@@ -1,0 +1,225 @@
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0022_img_00.png
+ROWS: 3 | PAGES: [22, 23, 24]
+- stu_hyb_001 | hybrid_ui | navigation | pages=[22, 23, 24] | Ở giao diện chính hiện tại, nếu muốn vào lớp đang bắt đầu ngay bây giờ thì nên chọn lối vào nào để nhanh nhất?
+- stu_hyb_003 | hybrid_ui | navigation | pages=[22] | Trong ảnh này, nếu muốn vào đúng buổi học sắp diễn ra từ bảng bên phải, bạn nên bấm vào đâu?
+- stu_hyb_004 | hybrid_ui | how_to | pages=[22] | Ở giao diện chính này, nếu Dynamic Island chưa hiện nhưng To-do có buổi sắp học, thao tác đúng là gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0038_img_00.png
+ROWS: 1 | PAGES: [38, 39]
+- stu_hyb_002 | hybrid_ui | navigation | pages=[38, 39] | Từ giao diện chính hiện tại, muốn xem danh sách bài tập sắp đến hạn thì nhấn vào mục nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0066_img_00.png
+ROWS: 2 | PAGES: [66]
+- stu_hyb_005 | hybrid_ui | state_recognition | pages=[66] | Trên giao diện mobile có thanh Dynamic Island hiển thị lớp đang diễn ra, muốn vào lớp ngay thì bạn bấm entry point nào?
+- stu_uie_003 | ui_essential | comparison | pages=[66] | So với layout mobile thường, dấu hiệu bố cục nào trên iPad cho thấy cách hiển thị thanh công cụ đã khác?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0024_img_00.png
+ROWS: 1 | PAGES: [24]
+- stu_hyb_006 | hybrid_ui | comparison | pages=[24] | Ở màn hình này, nếu bạn đã mở Lịch học và muốn vào đúng buổi theo ngày đã chọn, thao tác chính xác là gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0070_img_00.png
+ROWS: 3 | PAGES: [70]
+- stu_hyb_007 | hybrid_ui | state_recognition | pages=[70] | Trong màn hình lớp học trên thiết bị di động này, khi muốn xin phát biểu thì bạn nhấn control nào?
+- stu_hyb_013 | hybrid_ui | troubleshooting | pages=[70] | Ở thanh công cụ mobile hiện tại, nếu bạn chỉ thấy Chat và Giơ tay thì trạng thái quyền của học viên là gì?
+- stu_hyb_014 | hybrid_ui | state_recognition | pages=[70] | Trong cùng màn hình mobile này, dấu hiệu UI nào cho biết học viên vừa được cấp quyền tương tác?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0030_img_00.png
+ROWS: 1 | PAGES: [30]
+- stu_hyb_008 | hybrid_ui | how_to | pages=[30] | Khi bạn muốn thông báo rằng bạn có câu hỏi hoặc cần trợ giúp, bạn sẽ sử dụng công cụ nào trong thanh công cụ?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0031_img_00.png
+ROWS: 2 | PAGES: [31, 32, 33, 35, 36]
+- stu_hyb_009 | hybrid_ui | how_to | pages=[31, 32] | Ở thanh công cụ lớp học hiện tại, nếu giáo viên yêu cầu học viên nhấp vào nội dung trên bảng thì nên dùng công cụ nào?
+- stu_hyb_010 | hybrid_ui | state_recognition | pages=[31, 32, 33, 35, 36] | Ở thanh công cụ lớp học hiện tại, nếu giáo viên yêu cầu đánh dấu vùng quan trọng trên bảng thì nên dùng công cụ nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0035_img_00.png
+ROWS: 1 | PAGES: [35]
+- stu_hyb_011 | hybrid_ui | constraint_rule | pages=[35] | Ở trang công cụ Cloud Disk này, điều kiện nào phải đúng thì học viên mới mở được tài liệu?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0034_img_00.png
+ROWS: 1 | PAGES: [34]
+- stu_hyb_012 | hybrid_ui | how_to | pages=[34] | Ở thanh công cụ lớp học hiện tại, nếu bạn muốn gửi tin nhắn theo đúng ngữ cảnh bài đang hiển thị thì mở công cụ nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0051_img_00.png
+ROWS: 2 | PAGES: [51, 52]
+- stu_hyb_015 | hybrid_ui | navigation | pages=[51] | Ở màn hình lớp học hiện tại, nếu cần hỏi nhanh AI Tutor thì bạn mở mục nào ở phía bên trái?
+- stu_hyb_017 | hybrid_ui | state_recognition | pages=[51, 52] | Trong thanh bên trái, làm sao phân biệt khi nào dùng AI Tutor và khi nào dùng AI Learning Analytics?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0052_img_00.png
+ROWS: 2 | PAGES: [52]
+- stu_hyb_016 | hybrid_ui | how_to | pages=[52] | Bạn muốn xem phân tích tiến độ bằng AI Learning Analytics, ở giao diện này nên mở mục nào phía bên trái?
+- stu_hyb_018 | hybrid_ui | comparison | pages=[52] | Ở sidebar trái của lớp học, nếu bạn cần xem điểm yếu theo báo cáo tiến độ trước khi hỏi chi tiết, bạn chọn mục nào trước?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0057_img_00.png
+ROWS: 1 | PAGES: [57]
+- stu_hyb_019 | hybrid_ui | navigation | pages=[57] | Trong cửa sổ Tài khoản/Cài đặt đang mở, muốn chỉnh hệ thống lớp học thì bạn chọn mục menu nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0078_img_00.png
+ROWS: 1 | PAGES: [78]
+- stu_hyb_020 | hybrid_ui | how_to | pages=[78] | Trên giao diện mobile hiện tại, muốn vào cài đặt cá nhân để chỉnh thông báo hay âm thanh thì nên bắt đầu từ đâu?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0057_img_00.png
+ROWS: 5 | PAGES: [16, 57, 64]
+- tch_hyb_001 | hybrid_ui | how_to | pages=[57, 64] | Trong hộp thoại Create Lesson hiện tại, khi chưa muốn công bố ngay, bạn nên chọn hành động nào?
+- tch_hyb_004 | hybrid_ui | how_to | pages=[57] | Trong hộp thoại Create Lesson ở ảnh này, để mời thêm trợ giảng cho buổi học, bạn cần điền vào trường nào?
+- tch_hyb_025 | hybrid_ui | state_recognition | pages=[57] | Trong Create Lesson ở ảnh này, dấu hiệu UI nào cho thấy bạn đang ở màn hình phân vai cho buổi học?
+- tch_hyb_026 | hybrid_ui | role_permission | pages=[57] | Nếu muốn thêm một người hỗ trợ buổi học nhưng không gán họ là giáo viên chính, bạn phải nhập họ vào trường nào?
+- tch_hyb_027 | hybrid_ui | troubleshooting | pages=[16, 57] | Trong Create Lesson, bạn đã thêm người hỗ trợ nhưng họ không ghi hình được; cần kiểm tra quy tắc vai trò nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0042_img_00.png
+ROWS: 1 | PAGES: [42]
+- tch_hyb_002 | hybrid_ui | navigation | pages=[42] | Từ giao diện chính LMS trong ảnh này, nếu muốn chuẩn bị nội dung dạy trước giờ lên lớp thì bạn vào mục nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0052_img_00.png
+ROWS: 2 | PAGES: [52, 53]
+- tch_hyb_003 | hybrid_ui | how_to | pages=[52, 53] | Trong hộp thoại Create Unit hiện tại, trường nào bắt buộc để tạo chương?
+- tch_hyb_005 | hybrid_ui | state_recognition | pages=[52] | Ở hộp thoại Create Unit hiện tại, sau khi nhập tên chương, bạn nên kiểm tra yếu tố gì trên UI trước khi Create?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0053_img_01.png
+ROWS: 1 | PAGES: [53]
+- tch_hyb_006 | hybrid_ui | constraint_rule | pages=[53] | Trong màn hình quản lý Unit này, nếu muốn bỏ một chương nhưng vẫn giữ các hoạt động đang có, bạn chọn hướng xử lý nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0060_img_00.png
+ROWS: 1 | PAGES: [60]
+- tch_hyb_007 | hybrid_ui | how_to | pages=[60] | Ở phần Recording Settings trong Create Lesson hiện tại, nếu buổi học bắt buộc ghi hình thì bạn cần chỉnh control nào trước?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0064_img_00.png
+ROWS: 1 | PAGES: [64]
+- tch_hyb_008 | hybrid_ui | troubleshooting | pages=[64] | Ở bước cuối của hộp thoại Create Lesson hiện tại, nếu cần chỉnh lại thời gian thì thao tác nào an toàn hơn để không công bố sai lịch?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0159_img_00.png
+ROWS: 3 | PAGES: [159, 160]
+- tch_hyb_009 | hybrid_ui | navigation | pages=[159] | Tại toolbox hiện tại, muốn mở tài liệu từ máy để dạy ngay thì nên chọn công cụ nào?
+- tch_hyb_014 | hybrid_ui | how_to | pages=[159, 160] | Ở nhóm công cụ này, nếu mục tiêu là mở file có sẵn thay vì phát màn hình máy tính, bạn chọn tool nào?
+- tch_hyb_017 | hybrid_ui | state_recognition | pages=[159] | Dấu hiệu nào cho biết bạn đã mở đúng Toolbox để dùng Open File?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0160_img_00.png
+ROWS: 2 | PAGES: [160, 161]
+- tch_hyb_010 | hybrid_ui | navigation | pages=[160, 161] | Nếu cần chia sẻ trực tiếp màn hình dạy học từ giao diện lớp hiện tại, bạn mở công cụ nào trong toolbox?
+- tch_hyb_018 | hybrid_ui | comparison | pages=[160] | Ở nhóm tool này, khi cần phát toàn bộ màn hình thao tác thì chọn mục nào thay vì Lưu/Chia sẻ bảng?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0212_img_00.png
+ROWS: 1 | PAGES: [212]
+- tch_hyb_011 | hybrid_ui | navigation | pages=[212] | Ở giao diện bảng ghi chú (Small blackboard) này, khi cuộn sang trang bảng đen khác thì bảng ghi chú sẽ ở trạng thái nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0199_img_00.png
+ROWS: 1 | PAGES: [199]
+- tch_hyb_012 | hybrid_ui | how_to | pages=[199] | Khi cần bật nguồn hình từ camera phụ ngay trong buổi học, ở Toolbox bạn chọn gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0192_img_00.png
+ROWS: 2 | PAGES: [192]
+- tch_hyb_013 | hybrid_ui | how_to | pages=[192] | Trong màn hình mô tả công cụ Browser này, để mở trình duyệt tích hợp bạn bắt đầu bằng control nào?
+- tch_hyb_016 | hybrid_ui | state_recognition | pages=[192] | Bạn cần mở Browser nhưng chưa thấy ngay trên thanh công cụ chính của lớp; thao tác tìm đúng là gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0204_img_00.png
+ROWS: 1 | PAGES: [204]
+- tch_hyb_015 | hybrid_ui | how_to | pages=[204] | Trong phần công cụ truyền thông ở trang này, nếu bạn cần gửi trao đổi công khai cho cả lớp theo dạng chat thì nên dùng công cụ nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0161_img_00.png
+ROWS: 2 | PAGES: [161]
+- tch_hyb_019 | hybrid_ui | how_to | pages=[161] | Trong hộp Teacher Desktop Sharing ở ảnh này, nếu chỉ muốn chia sẻ một vùng màn hình thì bạn chọn chế độ nào?
+- tch_hyb_020 | hybrid_ui | navigation | pages=[161] | Ở giao diện chia sẻ màn hình hiện tại, nếu cần đổi từ một cửa sổ sang cửa sổ khác ngay trong giờ dạy thì thao tác hợp lệ là gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0158_img_00.png
+ROWS: 4 | PAGES: [158]
+- tch_hyb_021 | hybrid_ui | state_recognition | pages=[158] | Ở phần cài đặt giơ tay của trang này, muốn học viên tự động được lên bảng khi giơ tay thì bạn bật nút nào?
+- tch_hyb_022 | hybrid_ui | how_to | pages=[158] | Từ giao diện lớp học trong ảnh, đường thao tác đúng để bật tự động lên bảng khi giơ tay là gì?
+- tch_hyb_023 | hybrid_ui | comparison | pages=[158] | Khi công tắc tự động lên bảng đang bật ở màn hình này, hệ quả vận hành chính là gì?
+- tch_hyb_024 | hybrid_ui | constraint_rule | pages=[158] | Nếu lớp có nhiều học viên giơ tay liên tục, ở cài đặt này bạn nên làm gì để tránh lên bảng tự động quá nhiều?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0203_img_00.png
+ROWS: 3 | PAGES: [203]
+- tch_hyb_028 | hybrid_ui | constraint_rule | pages=[203] | Ở giao diện công cụ VNC hiện tại, trước khi thao tác bạn cần xác nhận điều kiện nền tảng nào từ handbook?
+- tch_hyb_029 | hybrid_ui | troubleshooting | pages=[203] | Nếu màn hình hiện tại đã mở được công cụ VNC, kết luận đúng về nền tảng đang dùng là gì?
+- tch_hyb_030 | hybrid_ui | comparison | pages=[203] | Với cùng tác vụ điều khiển từ xa, khi UI có nút VNC như ảnh này thì nên chọn luồng nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0064_img_00.png
+ROWS: 1 | PAGES: [64]
+- stu_uie_001 | ui_essential | state_recognition | pages=[64] | Sau khi bấm Enter từ lịch trước giờ học, nếu màn hình hiện đếm ngược thì trạng thái đó có ý nghĩa gì với việc vào lớp?
+
+SCREENSHOT: results/ingest/images/ClassIn-Student-Handbook/page_0067_img_00.png
+ROWS: 1 | PAGES: [67]
+- stu_uie_002 | ui_essential | state_recognition | pages=[67] | Khi buổi học kết thúc và giao diện bật hộp thoại đánh giá, bạn cần thao tác ở đâu để gửi phản hồi cho giáo viên?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0153_img_00.png
+ROWS: 1 | PAGES: [148]
+- tch_uie_001 | ui_essential | state_recognition | pages=[148] | Trên thanh tùy chỉnh phía trên, dấu hiệu nào cho biết khu vực hiển thị trạng thái mạng hiện tại của thiết bị giáo viên?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0152_img_00.png
+ROWS: 1 | PAGES: [152]
+- tch_uie_002 | ui_essential | constraint_rule | pages=[152] | Trong màn hình thiết lập chấm điểm, ở trạng thái nào thì mục chọn thang điểm bị khóa không thể chọn?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0166_img_01.png
+ROWS: 1 | PAGES: [161]
+- tch_uie_003 | ui_essential | state_recognition | pages=[161] | Trong Poll, sau khi đã ngừng trả lời, giáo viên dựa vào trạng thái nào để trao cúp cho học viên ngay lúc đó?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0171_img_00.png
+ROWS: 1 | PAGES: [171]
+- tch_uie_004 | ui_essential | state_recognition | pages=[171] | Khi thu lại Sketch Board, trạng thái giao diện nào cho thấy giáo viên phải ra quyết định lưu hay không lưu bài làm?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0175_img_00.png
+ROWS: 1 | PAGES: [175]
+- tch_uie_005 | ui_essential | role_permission | pages=[175] | Ở công cụ Stopwatch, quyền nào bị chặn đối với học viên chưa được cấp quyền?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0176_img_00.png
+ROWS: 1 | PAGES: [176]
+- tch_uie_006 | ui_essential | constraint_rule | pages=[176] | Trong Timer, sau khi giáo viên nhấn Start thì trạng thái điều khiển thay đổi thế nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0181_img_00.png
+ROWS: 1 | PAGES: [181]
+- tch_uie_007 | ui_essential | state_recognition | pages=[181] | Ở công cụ Buzzer, khi đã có người thắng, dấu hiệu UI nào xác nhận kết quả đã được chốt?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0183_img_00.png
+ROWS: 1 | PAGES: [183]
+- tch_uie_008 | ui_essential | state_recognition | pages=[183] | Trong Randomizer, biểu tượng hình người màu vàng trong danh sách học viên thể hiện trạng thái gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0214_img_00.png
+ROWS: 1 | PAGES: [209]
+- tch_uie_009 | ui_essential | comparison | pages=[209] | Trong X-way Browser, khác biệt trạng thái trước và sau khi bấm Start là gì ở phía học viên?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0218_img_00.png
+ROWS: 1 | PAGES: [213]
+- tch_uie_010 | ui_essential | state_recognition | pages=[213] | Trong Student List (Roster), chỉ báo "Số lần On-stage" dùng để nhận biết điều gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0163_img_00.png
+ROWS: 1 | PAGES: [157, 158]
+- tch_uie_b_001 | ui_essential | state_recognition | pages=[157, 158] | Khi giáo viên chia sẻ theo Khu vực tùy chỉnh, học viên và bản ghi lớp sẽ nhìn thấy phần nào của màn hình?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0162_img_00.png
+ROWS: 1 | PAGES: [157]
+- tch_uie_b_002 | ui_essential | role_permission | pages=[157] | Trong lúc đang chia sẻ màn hình, giáo viên mở ở đâu để đổi mức điều khiển của học viên đã được cấp quyền?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0170_img_00.png
+ROWS: 1 | PAGES: [165]
+- tch_uie_b_003 | ui_essential | how_to | pages=[165] | Ở giai đoạn học sinh đang làm bài trên Sketch Board, giáo viên dùng nút nào để thu bảng của cả lớp ngay lúc đó?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0171_img_01.png
+ROWS: 1 | PAGES: [166]
+- tch_uie_b_004 | ui_essential | how_to | pages=[166] | Sau khi đã thu lại Sketch Board, nếu muốn cho học viên tiếp tục làm trên chính bảng đó thì giáo viên phải bấm gì?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0185_img_01.png
+ROWS: 1 | PAGES: [180]
+- tch_uie_b_005 | ui_essential | how_to | pages=[180] | Trước khi bắt đầu Breakout Room, giáo viên phải bật tùy chọn nào để chép nội dung lớp chính sang các nhóm?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0186_img_00.png
+ROWS: 2 | PAGES: [181]
+- tch_uie_b_006 | ui_essential | comparison | pages=[181] | Trong Breakout Room, nếu giáo viên chỉ muốn quan sát nhóm từ bên ngoài chứ không vào hẳn nhóm thì phải chọn gì?
+- tch_uie_b_007 | ui_essential | how_to | pages=[181] | Khi đang chia nhóm mà vẫn muốn thông báo hoặc giảng cho tất cả các nhóm cùng lúc, giáo viên dùng tùy chọn nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0187_img_00.png
+ROWS: 1 | PAGES: [182]
+- tch_uie_b_008 | ui_essential | state_recognition | pages=[182] | Sau khi thảo luận nhóm xong, nếu muốn mang nội dung của một nhóm về lớp chính để cả lớp cùng xem thì giáo viên dùng biểu tượng nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0188_img_01.png
+ROWS: 1 | PAGES: [183]
+- tch_uie_b_009 | ui_essential | comparison | pages=[183] | Ở bước chọn loại bảng cộng tác, nếu giáo viên cần nhập mã nhiều ngôn ngữ và có tô sáng cú pháp thì nên chọn loại nào?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0200_img_00.png
+ROWS: 1 | PAGES: [194, 195]
+- tch_uie_b_010 | ui_essential | navigation | pages=[194, 195] | Trong Secondary Camera, giáo viên dùng control nào để chọn đúng camera phụ cần sử dụng?
+
+SCREENSHOT: results/ingest/images/ClassIn-Teacher-Handbook/page_0206_img_01.png
+ROWS: 2 | PAGES: [200, 201]
+- tch_uie_b_011 | ui_essential | navigation | pages=[200, 201] | Trong Video Gallery, nếu muốn đổi nhóm camera học sinh nào được phép hiển thị trên màn hình ghép thì giáo viên chỉnh ở đâu?
+- tch_uie_b_012 | ui_essential | state_recognition | pages=[200, 201] | Trong cửa sổ Video Gallery, giáo viên dùng nút nào để chụp ảnh lớp ngay từ màn hình ghép?
+

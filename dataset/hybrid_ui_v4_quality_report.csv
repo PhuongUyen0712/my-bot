@@ -1,0 +1,11 @@
+metric,value
+total_rows,50
+student_count,20
+teacher_count,30
+non_empty_screenshot,50
+existing_screenshot_files,50
+duplicate_question_count,0
+duplicate_answer_count,0
+total_issues,0
+
+issue_detail

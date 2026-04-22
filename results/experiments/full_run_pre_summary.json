@@ -1,0 +1,16 @@
+{
+  "timestamp": "20260307_111302",
+  "backup_path": "results/experiments/ragas_scores_detailed.backup_20260307_111302.csv",
+  "output_csv_path": "results/experiments/ragas_scores_detailed.csv",
+  "total_rows": 312,
+  "status_counts": {
+    "pending": 305,
+    "success": 6,
+    "failed": 1
+  },
+  "pending_by_experiment": {
+    "proposed_full": 103,
+    "baseline_llm_only": 101,
+    "baseline_rag_text_only": 101
+  }
+}

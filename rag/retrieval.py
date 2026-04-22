@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import math
 import pickle
 from dataclasses import dataclass
@@ -131,6 +132,11 @@ class HybridRetriever:
             base += _token_overlap_boost(query, v["text"])
             meta = v.get("meta") or {}
             image_paths = meta.get("image_paths") or []
+            if (not image_paths) and isinstance(meta.get("image_paths_json"), str):
+                try:
+                    image_paths = json.loads(meta["image_paths_json"])
+                except Exception:
+                    image_paths = []
             if not isinstance(image_paths, list):
                 image_paths = []
             scored.append(

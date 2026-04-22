@@ -1,0 +1,55 @@
+══════════════════════════════════════════════════════════════════════
+📊 DETAILED FINAL DATASET REPORT
+══════════════════════════════════════════════════════════════════════
+
+Total samples: 104
+Dedup threshold (cosine): 0.9
+Before dedup: 120
+Removed as near-duplicate: 16 (13.33%)
+After dedup: 104 (86.67%)
+
+1) Question Type Distribution
+- unknown                   66 ( 63.46%) █████████████░░░░░░░
+- multi-hop-specific        28 ( 26.92%) █████░░░░░░░░░░░░░░░
+- multi-hop-abstract        10 (  9.62%) ██░░░░░░░░░░░░░░░░░░
+
+2) Difficulty Distribution
+- easy                      48 ( 46.15%) █████████░░░░░░░░░░░
+- hard                      38 ( 36.54%) ███████░░░░░░░░░░░░░
+- medium                    18 ( 17.31%) ███░░░░░░░░░░░░░░░░░
+
+3) Question Style Distribution
+- troubleshoot              41 ( 39.42%) ████████░░░░░░░░░░░░
+- multihop                  38 ( 36.54%) ███████░░░░░░░░░░░░░
+- unknown                   16 ( 15.38%) ███░░░░░░░░░░░░░░░░░
+- compare                    9 (  8.65%) ██░░░░░░░░░░░░░░░░░░
+
+4) Multi-source Structure
+- Samples with 1 source(s): 66 ( 63.46%)
+- Samples with 2 source(s): 38 ( 36.54%)
+
+5) Source PDF Coverage (counting source occurrences)
+- documents/ClassIn-Student-Handbook.pdf         74 ( 52.11%)
+- documents/ClassIn-Teacher-Handbook.pdf         68 ( 47.89%)
+
+6) Top Tags
+- troubleshoot              28 ( 26.92%)
+- ClassIn                   20 ( 19.23%)
+- giáo viên                 10 (  9.62%)
+- UI                        10 (  9.62%)
+- multi-hop                  8 (  7.69%)
+- hướng dẫn                  7 (  6.73%)
+- troubleshooting            7 (  6.73%)
+- thao tác UI                6 (  5.77%)
+- lớp học                    5 (  4.81%)
+- UI interaction             5 (  4.81%)
+- camera                     5 (  4.81%)
+- UI operation               4 (  3.85%)
+- To-do                      4 (  3.85%)
+- Troubleshoot               4 (  3.85%)
+- UI navigation              4 (  3.85%)
+
+7) Balance Indicators
+- Single-hop ratio: 66/104 (63.46%)
+- Multi-hop ratio: 38/104 (36.54%)
+- Difficulty mix (easy/medium/hard): 48/18/38

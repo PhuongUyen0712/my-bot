@@ -1,0 +1,109 @@
+{
+  "output_csv_path": "results\\experiments\\ragas_scores_detailed.csv",
+  "rows_total": 312,
+  "completed_before": 5,
+  "completed_after": 5,
+  "rows_tested_second_pass": 0,
+  "key_match_input_output": {
+    "same_key_set": true,
+    "input_only_keys": [],
+    "output_only_keys": [],
+    "output_duplicate_keys": 0
+  },
+  "no_recompute_of_existing_rows": {
+    "unchanged_old_rows_count": 5,
+    "changed_old_rows_count": 0,
+    "changed_old_rows_sample": []
+  },
+  "non_null_metric_counts_before": {
+    "answer_correctness": 6,
+    "answer_relevancy": 57,
+    "answer_similarity": 7,
+    "faithfulness": 3,
+    "context_precision": 4,
+    "context_recall": 4
+  },
+  "non_null_metric_counts_after": {
+    "answer_correctness": 6,
+    "answer_relevancy": 57,
+    "answer_similarity": 7,
+    "faithfulness": 3,
+    "context_precision": 4,
+    "context_recall": 4
+  },
+  "non_null_counts_non_decreasing": {
+    "answer_correctness": true,
+    "answer_relevancy": true,
+    "answer_similarity": true,
+    "faithfulness": true,
+    "context_precision": true,
+    "context_recall": true
+  },
+  "retrieval_metric_rules": {
+    "baseline_llm_only_retrieval_metrics_all_nan": true,
+    "rag_methods_retrieval_metrics_present": false,
+    "tested_new_rows_count": 0
+  },
+  "preview_rows": [
+    {
+      "experiment": "baseline_llm_only",
+      "id": "auto_007",
+      "answer_correctness": 0.4994039217895647,
+      "answer_relevancy": 0.033206687050933,
+      "answer_similarity": 0.9387921577464944,
+      "faithfulness": NaN,
+      "context_precision": NaN,
+      "context_recall": NaN,
+      "eval_status": "success",
+      "processed_at": "2026-03-07T10:54:54.666300"
+    },
+    {
+      "experiment": "baseline_rag_text_only",
+      "id": "auto_007",
+      "answer_correctness": 0.6913953405565709,
+      "answer_relevancy": 0.8060783966137833,
+      "answer_similarity": 0.965581362226284,
+      "faithfulness": 1.0,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "eval_status": "success",
+      "processed_at": "2026-03-07T10:55:17.225109"
+    },
+    {
+      "experiment": "proposed_full",
+      "id": "auto_007",
+      "answer_correctness": 0.6096839898533567,
+      "answer_relevancy": 0.7938154605545534,
+      "answer_similarity": 0.9387359594134268,
+      "faithfulness": 0.4444444444444444,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "eval_status": "success",
+      "processed_at": "2026-03-07T11:01:31.261128"
+    },
+    {
+      "experiment": "baseline_llm_only",
+      "id": "auto_009",
+      "answer_correctness": 0.2307966099332317,
+      "answer_relevancy": 0.0,
+      "answer_similarity": 0.9231864397329268,
+      "faithfulness": NaN,
+      "context_precision": NaN,
+      "context_recall": NaN,
+      "eval_status": "success",
+      "processed_at": "2026-03-07T10:57:17.531692"
+    },
+    {
+      "experiment": "baseline_rag_text_only",
+      "id": "auto_009",
+      "answer_correctness": 0.8879225243108078,
+      "answer_relevancy": 0.8294873143566126,
+      "answer_similarity": 0.9802615258146596,
+      "faithfulness": 0.4285714285714285,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "eval_status": "success",
+      "processed_at": "2026-03-07T10:57:39.741999"
+    }
+  ]
+}

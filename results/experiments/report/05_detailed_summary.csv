@@ -1,0 +1,4 @@
+Experiment,Samples,Context Recall (mean),Context Recall (std),Context Precision (mean),Context Precision (std),Answer Similarity (mean),Answer Similarity (std)
+baseline_llm_only,104,0.0000,0.0000,0.0000,0.0000,0.8338,0.0546
+baseline_rag_text_only,104,0.9400,0.0769,1.0000,0.0000,0.8422,0.0483
+proposed_full,104,0.9228,0.0765,1.0000,0.0000,0.8562,0.0492

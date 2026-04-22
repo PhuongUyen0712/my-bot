@@ -130,7 +130,8 @@ def build_index_from_pages(
         meta = {
             "source_pdf": page.source_pdf,
             "page": page.page,
-            "image_paths": image_paths,
+            "image_paths_json": json.dumps(image_paths, ensure_ascii=False),
+            "image_count": len(image_paths),
             "indexing_strategy": indexing_strategy,
         }
 

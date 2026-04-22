@@ -1,0 +1,51 @@
+id,problematic,reasons,empty_screenshot_path,screenshot_path_exists_on_disk,duplicate_question,duplicate_reference_answer,generic_question,generic_answer,suspicious_grounding,too_text_only,too_vision_only,blueprint_mismatch,sidebar_left_right_mismatch,role_v2,category_v2,difficulty_v2,question_type_v2,source_pdf_v2,source_pages_v2,screenshot_path_v2
+stu_hyb_001,0,,0,1,0,0,0,0,0,0,0,0,0,student,entry-point,easy,navigation,ClassIn-Student-Handbook.pdf,"[22, 23, 24]",results/ingest/images/ClassIn-Student-Handbook/page_0022_img_00.png
+stu_hyb_002,0,,0,1,0,0,0,0,0,0,0,0,0,student,entry-point,easy,navigation,ClassIn-Student-Handbook.pdf,"[38, 39]",results/ingest/images/ClassIn-Student-Handbook/page_0038_img_00.png
+stu_hyb_003,0,,0,1,0,0,0,0,0,0,0,0,0,student,entry-point,medium,navigation,ClassIn-Student-Handbook.pdf,"[22, 23, 24]",results/ingest/images/ClassIn-Student-Handbook/page_0022_img_00.png
+stu_hyb_004,0,,0,1,0,0,0,0,0,0,0,0,0,student,entry-point,medium,how_to,ClassIn-Student-Handbook.pdf,"[22, 23]",results/ingest/images/ClassIn-Student-Handbook/page_0022_img_00.png
+stu_hyb_005,0,,0,1,0,0,0,0,0,0,0,0,0,student,entry-point,medium,state_recognition,ClassIn-Student-Handbook.pdf,"[65, 66, 67]",results/ingest/images/ClassIn-Student-Handbook/page_0065_img_00.png
+stu_hyb_006,0,,0,1,0,0,0,0,0,0,0,0,0,student,entry-point,hard,comparison,ClassIn-Student-Handbook.pdf,"[24, 39]",results/ingest/images/ClassIn-Student-Handbook/page_0024_img_00.png
+stu_hyb_007,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,easy,state_recognition,ClassIn-Student-Handbook.pdf,[70],results/ingest/images/ClassIn-Student-Handbook/page_0070_img_00.png
+stu_hyb_008,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,easy,how_to,ClassIn-Student-Handbook.pdf,[30],results/ingest/images/ClassIn-Student-Handbook/page_0030_img_00.png
+stu_hyb_009,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,medium,how_to,ClassIn-Student-Handbook.pdf,"[31, 32]",results/ingest/images/ClassIn-Student-Handbook/page_0031_img_00.png
+stu_hyb_010,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,medium,state_recognition,ClassIn-Student-Handbook.pdf,"[31, 32, 33, 35, 36]",results/ingest/images/ClassIn-Student-Handbook/page_0031_img_00.png
+stu_hyb_011,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,medium,constraint_rule,ClassIn-Student-Handbook.pdf,[35],results/ingest/images/ClassIn-Student-Handbook/page_0035_img_00.png
+stu_hyb_012,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,hard,how_to,ClassIn-Student-Handbook.pdf,[34],results/ingest/images/ClassIn-Student-Handbook/page_0034_img_00.png
+stu_hyb_013,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,hard,troubleshooting,ClassIn-Student-Handbook.pdf,[70],results/ingest/images/ClassIn-Student-Handbook/page_0070_img_00.png
+stu_hyb_014,0,,0,1,0,0,0,0,0,0,0,0,0,student,state-toolbar,hard,state_recognition,ClassIn-Student-Handbook.pdf,[70],results/ingest/images/ClassIn-Student-Handbook/page_0070_img_00.png
+stu_hyb_015,0,,0,1,0,0,0,0,0,0,0,0,0,student,sidebar-feature,easy,navigation,ClassIn-Student-Handbook.pdf,[51],results/ingest/images/ClassIn-Student-Handbook/page_0051_img_00.png
+stu_hyb_016,0,,0,1,0,0,0,0,0,0,0,0,0,student,sidebar-feature,medium,how_to,ClassIn-Student-Handbook.pdf,[52],results/ingest/images/ClassIn-Student-Handbook/page_0052_img_00.png
+stu_hyb_017,0,,0,1,0,0,0,0,0,0,0,0,0,student,sidebar-feature,medium,state_recognition,ClassIn-Student-Handbook.pdf,"[51, 52]",results/ingest/images/ClassIn-Student-Handbook/page_0051_img_00.png
+stu_hyb_018,0,,0,1,0,0,0,0,0,0,0,0,0,student,sidebar-feature,hard,comparison,ClassIn-Student-Handbook.pdf,"[51, 52]",results/ingest/images/ClassIn-Student-Handbook/page_0051_img_00.png
+stu_hyb_019,0,,0,1,0,0,0,0,0,0,0,0,0,student,settings-nav,medium,navigation,ClassIn-Student-Handbook.pdf,"[57, 58]",results/ingest/images/ClassIn-Student-Handbook/page_0057_img_00.png
+stu_hyb_020,0,,0,1,0,0,0,0,0,0,0,0,0,student,settings-nav,hard,how_to,ClassIn-Student-Handbook.pdf,[78],results/ingest/images/ClassIn-Student-Handbook/page_0078_img_00.png
+tch_hyb_001,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,easy,how_to,ClassIn-Teacher-Handbook.pdf,"[57, 64]",results/ingest/images/ClassIn-Teacher-Handbook/page_0057_img_00.png
+tch_hyb_002,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,easy,navigation,ClassIn-Teacher-Handbook.pdf,"[42, 52, 56]",results/ingest/images/ClassIn-Teacher-Handbook/page_0042_img_00.png
+tch_hyb_003,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,easy,how_to,ClassIn-Teacher-Handbook.pdf,"[52, 53]",results/ingest/images/ClassIn-Teacher-Handbook/page_0052_img_00.png
+tch_hyb_004,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,medium,how_to,ClassIn-Teacher-Handbook.pdf,[57],results/ingest/images/ClassIn-Teacher-Handbook/page_0057_img_00.png
+tch_hyb_005,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,[52],results/ingest/images/ClassIn-Teacher-Handbook/page_0052_img_00.png
+tch_hyb_006,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,medium,constraint_rule,ClassIn-Teacher-Handbook.pdf,[53],results/ingest/images/ClassIn-Teacher-Handbook/page_0053_img_00.png
+tch_hyb_007,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,hard,how_to,ClassIn-Teacher-Handbook.pdf,"[60, 64]",results/ingest/images/ClassIn-Teacher-Handbook/page_0060_img_00.png
+tch_hyb_008,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,create-modal,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[64],results/ingest/images/ClassIn-Teacher-Handbook/page_0064_img_00.png
+tch_hyb_009,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,[159],results/ingest/images/ClassIn-Teacher-Handbook/page_0159_img_00.png
+tch_hyb_010,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,"[160, 161]",results/ingest/images/ClassIn-Teacher-Handbook/page_0160_img_00.png
+tch_hyb_011,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,[212],results/ingest/images/ClassIn-Teacher-Handbook/page_0212_img_00.png
+tch_hyb_012,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,easy,how_to,ClassIn-Teacher-Handbook.pdf,[199],results/ingest/images/ClassIn-Teacher-Handbook/page_0199_img_00.png
+tch_hyb_013,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,medium,how_to,ClassIn-Teacher-Handbook.pdf,"[192, 198]",results/ingest/images/ClassIn-Teacher-Handbook/page_0192_img_00.png
+tch_hyb_014,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,medium,how_to,ClassIn-Teacher-Handbook.pdf,"[160, 200]",results/ingest/images/ClassIn-Teacher-Handbook/page_0160_img_00.png
+tch_hyb_015,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,medium,how_to,ClassIn-Teacher-Handbook.pdf,"[204, 205]",results/ingest/images/ClassIn-Teacher-Handbook/page_0204_img_00.png
+tch_hyb_016,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,"[160, 192]",results/ingest/images/ClassIn-Teacher-Handbook/page_0160_img_00.png
+tch_hyb_017,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,"[192, 198]",results/ingest/images/ClassIn-Teacher-Handbook/page_0192_img_00.png
+tch_hyb_018,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,toolbox,hard,comparison,ClassIn-Teacher-Handbook.pdf,"[159, 160]",results/ingest/images/ClassIn-Teacher-Handbook/page_0159_img_00.png
+tch_hyb_019,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,settings-modes,easy,how_to,ClassIn-Teacher-Handbook.pdf,[161],results/ingest/images/ClassIn-Teacher-Handbook/page_0161_img_00.png
+tch_hyb_020,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,settings-modes,medium,navigation,ClassIn-Teacher-Handbook.pdf,[161],results/ingest/images/ClassIn-Teacher-Handbook/page_0161_img_00.png
+tch_hyb_021,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,settings-modes,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,[158],results/ingest/images/ClassIn-Teacher-Handbook/page_0158_img_00.png
+tch_hyb_022,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,settings-modes,medium,how_to,ClassIn-Teacher-Handbook.pdf,[158],results/ingest/images/ClassIn-Teacher-Handbook/page_0158_img_00.png
+tch_hyb_023,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,settings-modes,hard,comparison,ClassIn-Teacher-Handbook.pdf,"[158, 160]",results/ingest/images/ClassIn-Teacher-Handbook/page_0158_img_00.png
+tch_hyb_024,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,settings-modes,hard,constraint_rule,ClassIn-Teacher-Handbook.pdf,[158],results/ingest/images/ClassIn-Teacher-Handbook/page_0158_img_00.png
+tch_hyb_025,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,role-state,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,"[14, 15, 16]",results/ingest/images/ClassIn-Teacher-Handbook/page_0016_img_00.png
+tch_hyb_026,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,role-state,hard,role_permission,ClassIn-Teacher-Handbook.pdf,"[14, 15, 16]",results/ingest/images/ClassIn-Teacher-Handbook/page_0016_img_00.png
+tch_hyb_027,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,role-state,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[16],results/ingest/images/ClassIn-Teacher-Handbook/page_0016_img_00.png
+tch_hyb_028,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,platform-limit,medium,constraint_rule,ClassIn-Teacher-Handbook.pdf,[203],results/ingest/images/ClassIn-Teacher-Handbook/page_0203_img_00.png
+tch_hyb_029,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,platform-limit,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[203],results/ingest/images/ClassIn-Teacher-Handbook/page_0203_img_00.png
+tch_hyb_030,0,,0,1,0,0,0,0,0,0,0,0,0,teacher,platform-limit,hard,comparison,ClassIn-Teacher-Handbook.pdf,[203],results/ingest/images/ClassIn-Teacher-Handbook/page_0203_img_00.png

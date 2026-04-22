@@ -1,0 +1,116 @@
+📋 QUALIFY REPORT
+======================================================================
+
+Input:     196 samples
+Qualified: 156 (79%)
+Rejected:  40 (20%)
+
+Top reject reasons:
+  • No specific UI mentions: 29 (72%)
+  • Vague/generic phrases: 7 (17%)
+  • Too few steps (0, min 3): 3 (7%)
+  • Too few steps (2, min 3): 3 (7%)
+
+
+Rejected samples (top 20):
+----------------------------------------------------------------------
+
+1. ID: auto_006
+   Type: unknown
+   Q: Làm thế nào để giáo viên thiết lập cài đặt cho việc ghi hình buổi học?...
+   Issues: Vague/generic phrases
+
+2. ID: auto_048
+   Type: unknown
+   Q: Tôi đang cố gắng điều chỉnh các tùy chọn học tập của mình trong ClassIn nhưng kh...
+   Issues: Vague/generic phrases
+
+3. ID: auto_063
+   Type: unknown
+   Q: Trong quá trình chỉnh sửa tên tài khoản, hãy so sánh chức năng và vị trí thao tá...
+   Issues: Vague/generic phrases
+
+4. ID: auto_067
+   Type: unknown
+   Q: So sánh cách thức học viên vào lớp học thông qua thanh Dynamic Island khi có lớp...
+   Issues: Vague/generic phrases
+
+5. ID: auto_068
+   Type: unknown
+   Q: So sánh các bước cơ bản để xử lý một lời mời kết bạn, chỉ ra điểm giống và khác ...
+   Issues: Vague/generic phrases
+
+6. ID: auto_102
+   Type: unknown
+   Q: Tôi đang gặp sự cố khi Camera không thể bật bình thường trong hệ thống. Tôi nên ...
+   Issues: Vague/generic phrases
+
+7. ID: auto_124
+   Type: multi-hop-abstract
+   Q: Trong bối cảnh học tập trực tuyến trên ClassIn, hãy phân tích cách các thiết lập...
+   Issues: No specific UI mentions
+
+8. ID: auto_128
+   Type: multi-hop-abstract
+   Q: Làm thế nào để người dùng có thể bắt đầu sử dụng ClassIn và tận dụng các tính nă...
+   Issues: No specific UI mentions
+
+9. ID: auto_129
+   Type: multi-hop-abstract
+   Q: Giáo viên nên cân nhắc điều gì khi lựa chọn giữa lớp học tiêu chuẩn và lớp học c...
+   Issues: No specific UI mentions
+
+10. ID: auto_131
+   Type: multi-hop-abstract
+   Q: Khi nào người dùng cần tương tác với các tùy chọn 'Cài đặt' trong ClassIn và có ...
+   Issues: Too few steps (0, min 3)
+
+11. ID: auto_132
+   Type: multi-hop-specific
+   Q: Bạn muốn đăng ký tài khoản ClassIn bằng số điện thoại và sau đó đăng nhập để tha...
+   Issues: Too few steps (0, min 3), No specific UI mentions
+
+12. ID: auto_133
+   Type: multi-hop-abstract
+   Q: Trên ClassIn, một học viên có thể chủ động theo dõi và hoàn thành các hoạt động ...
+   Issues: No specific UI mentions
+
+13. ID: auto_136
+   Type: multi-hop-specific
+   Q: Sau khi giáo viên đã chỉnh sửa tên một Chương trình học (Course) trong ClassIn, ...
+   Issues: No specific UI mentions
+
+14. ID: auto_137
+   Type: multi-hop-abstract
+   Q: Khi học sinh muốn tham gia một lớp học ClassIn và sau đó hoàn thành các hoạt độn...
+   Issues: No specific UI mentions
+
+15. ID: auto_136
+   Type: multi-hop-abstract
+   Q: ClassIn cung cấp nhiều cách để người dùng quản lý các lời mời kết bạn. Dựa trên ...
+   Issues: No specific UI mentions
+
+16. ID: auto_141
+   Type: multi-hop-abstract
+   Q: Khi một người dùng mới bắt đầu với ClassIn, quy trình thiết lập tài khoản ban đầ...
+   Issues: No specific UI mentions
+
+17. ID: auto_137
+   Type: multi-hop-abstract
+   Q: Khi sử dụng ClassIn, người dùng có thể tối ưu hóa trải nghiệm tương tác ở cả gia...
+   Issues: No specific UI mentions
+
+18. ID: auto_145
+   Type: multi-hop-abstract
+   Q: Với vai trò là Giáo viên chủ nhiệm (Head Teacher) trên ClassIn, hãy phân tích tổ...
+   Issues: No specific UI mentions
+
+19. ID: auto_148
+   Type: multi-hop-specific
+   Q: Là một học viên trong một Lớp học tiêu chuẩn, bạn muốn xem lại video bài giảng c...
+   Issues: No specific UI mentions
+
+20. ID: auto_144
+   Type: multi-hop-specific
+   Q: Giả sử bạn là một giáo viên muốn tổ chức lại nội dung bài giảng của mình trong C...
+   Issues: No specific UI mentions

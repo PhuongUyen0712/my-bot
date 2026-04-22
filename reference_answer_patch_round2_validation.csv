@@ -1,0 +1,12 @@
+﻿check_name,status,details
+hybrid_ui_total_50_unchanged,PASS,count=50
+td_student_18_total_unchanged,PASS,count=18
+only_target_ids_changed_check,PASS,"changed_ids=['stu_hyb_014', 'stu_hyb_015', 'stu_hyb_016', 'stu_txt_015', 'tch_hyb_030']"
+hybrid_ui_nonanswer_fields_unchanged_check,PASS,Hybrid non-answer fields unchanged against authoritative base
+stu_txt_015_nonanswer_fields_restored_check,PASS,Restored required non-answer constraints for stu_txt_015
+source_pages_stu_txt_015_is_30_70_check,PASS,"source_pages=[30,70]"
+vietnamese_answers_check,PASS,Patched answers are Vietnamese
+no_essay_like_answers_check,PASS,Patched answers <=2 short sentences
+no_unsupported_inference_check,PASS,No unsupported recommendation/inference wording
+hybrid_priority_ids_more_precise_check,PASS,All 4 mandatory hybrid IDs were patched with higher precision
+review_only_ids_checked_check,PASS,"logged_no_change=['tch_hyb_004', 'tch_hyb_015', 'tch_hyb_025']"

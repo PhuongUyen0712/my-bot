@@ -1,0 +1,51 @@
+slot_id,role_blueprint,category_blueprint,difficulty_blueprint,question_type_blueprint,role_draft,category_draft,difficulty_draft,question_type_draft,source_pdf_draft,source_pages_draft,screenshot_path_draft,missing_screenshot_path,mismatch_category,mismatch_difficulty,mismatch_question_type,mismatch_role,mismatch_source_pdf,invalid_question_type,suspicious_source_grounding,speculative_or_generic_answer,too_text_only,too_vision_only,problematic
+stu_hyb_001,student,entry-point,easy,navigation,student,entry-point,easy,navigation,ClassIn-Student-Handbook.pdf,"[22, 23, 24]",,1,0,0,0,0,0,0,0,0,0,0,1
+stu_hyb_002,student,entry-point,easy,navigation,student,entry-point,easy,navigation,ClassIn-Student-Handbook.pdf,"[38, 39]",,1,0,0,0,0,0,0,0,1,0,0,1
+stu_hyb_003,student,entry-point,medium,navigation,student,entry-point,medium,how_to,ClassIn-Student-Handbook.pdf,"[50, 51, 52]",,1,0,0,1,0,0,0,0,0,1,0,1
+stu_hyb_004,student,entry-point,medium,how_to,student,entry-point,medium,navigation,ClassIn-Student-Handbook.pdf,"[55, 56, 57]",,1,0,0,1,0,0,0,0,1,0,0,1
+stu_hyb_005,student,entry-point,medium,state_recognition,student,entry-point,hard,state_recognition,ClassIn-Student-Handbook.pdf,"[59, 60, 61, 62, 63, 64, 65]",,1,0,1,0,0,0,0,1,1,1,0,1
+stu_hyb_006,student,entry-point,hard,comparison,student,entry-point,hard,comparison,ClassIn-Student-Handbook.pdf,"[26, 29, 32, 34, 35, 36, 37]",,1,0,0,0,0,0,0,1,1,0,0,1
+stu_hyb_007,student,state-toolbar,easy,state_recognition,student,state-toolbar,easy,state_recognition,ClassIn-Student-Handbook.pdf,"[27, 30, 31, 33, 34, 35, 36]",,1,0,0,0,0,0,0,1,0,0,0,1
+stu_hyb_008,student,state-toolbar,easy,how_to,student,state-toolbar,easy,how_to,ClassIn-Student-Handbook.pdf,[30],,1,0,0,0,0,0,0,0,0,0,0,1
+stu_hyb_009,student,state-toolbar,medium,how_to,student,state-toolbar,medium,how_to,ClassIn-Student-Handbook.pdf,"[31, 32]",,1,0,0,0,0,0,0,0,0,1,0,1
+stu_hyb_010,student,state-toolbar,medium,state_recognition,student,state-toolbar,medium,state_recognition,ClassIn-Student-Handbook.pdf,"[31, 32, 33, 35, 36]",,1,0,0,0,0,0,0,0,0,0,0,1
+stu_hyb_011,student,state-toolbar,medium,constraint_rule,student,state-toolbar,medium,constraint_rule,ClassIn-Student-Handbook.pdf,[35],,1,0,0,0,0,0,0,0,0,1,0,1
+stu_hyb_012,student,state-toolbar,hard,how_to,student,state-toolbar,hard,how_to,ClassIn-Student-Handbook.pdf,[34],,1,0,0,0,0,0,0,0,1,1,0,1
+stu_hyb_013,student,state-toolbar,hard,troubleshooting,student,state-toolbar,hard,troubleshooting,ClassIn-Student-Handbook.pdf,"[27, 30, 31]",,1,0,0,0,0,0,0,0,1,0,0,1
+stu_hyb_014,student,state-toolbar,hard,state_recognition,student,sidebar-feature,easy,navigation,ClassIn-Student-Handbook.pdf,"[51, 52]",,1,1,1,1,0,0,0,0,0,1,0,1
+stu_hyb_015,student,sidebar-feature,easy,navigation,student,sidebar-feature,medium,how_to,ClassIn-Student-Handbook.pdf,[52],,1,0,1,1,0,0,0,0,0,1,0,1
+stu_hyb_016,student,sidebar-feature,medium,how_to,student,sidebar-feature,medium,state_recognition,ClassIn-Student-Handbook.pdf,"[51, 52]",,1,0,0,1,0,0,0,0,1,0,0,1
+stu_hyb_017,student,sidebar-feature,medium,state_recognition,student,sidebar-feature,hard,comparison,ClassIn-Student-Handbook.pdf,"[48, 50, 51, 52]",,1,0,1,1,0,0,0,0,0,1,0,1
+stu_hyb_018,student,sidebar-feature,hard,comparison,student,settings-nav,medium,navigation,ClassIn-Student-Handbook.pdf,"[55, 56, 57, 58]",,1,1,1,1,0,0,0,0,1,1,0,1
+stu_hyb_019,student,settings-nav,medium,navigation,student,settings-nav,hard,how_to,ClassIn-Student-Handbook.pdf,"[57, 58]",,1,0,1,1,0,0,0,0,1,0,0,1
+stu_hyb_020,student,settings-nav,hard,how_to,student,entry-point,medium,navigation,ClassIn-Student-Handbook.pdf,[37],,1,1,1,1,0,0,0,0,1,1,0,1
+tch_hyb_001,teacher,create-modal,easy,how_to,teacher,create-modal,easy,how_to,ClassIn-Teacher-Handbook.pdf,"[56, 57, 58, 59, 60, 61, 62, 63, 64, 65]",,1,0,0,0,0,0,0,1,1,0,0,1
+tch_hyb_002,teacher,create-modal,easy,navigation,teacher,create-modal,easy,navigation,ClassIn-Teacher-Handbook.pdf,"[42, 52, 56]",,1,0,0,0,0,0,0,0,0,1,0,1
+tch_hyb_003,teacher,create-modal,easy,how_to,teacher,create-modal,easy,how_to,ClassIn-Teacher-Handbook.pdf,"[52, 53]",,1,0,0,0,0,0,0,0,0,0,0,1
+tch_hyb_004,teacher,create-modal,medium,how_to,teacher,create-modal,medium,how_to,ClassIn-Teacher-Handbook.pdf,"[42, 43, 44, 45, 46, 47]",,1,0,0,0,0,0,0,0,1,1,0,1
+tch_hyb_005,teacher,create-modal,medium,state_recognition,teacher,create-modal,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,"[48, 49, 50, 51]",,1,0,0,0,0,0,0,0,1,1,0,1
+tch_hyb_006,teacher,create-modal,medium,constraint_rule,teacher,create-modal,medium,constraint_rule,ClassIn-Teacher-Handbook.pdf,[53],,1,0,0,0,0,0,0,0,0,1,0,1
+tch_hyb_007,teacher,create-modal,hard,how_to,teacher,create-modal,hard,how_to,ClassIn-Teacher-Handbook.pdf,"[60, 61, 62, 63, 64]",,1,0,0,0,0,0,0,0,1,1,0,1
+tch_hyb_008,teacher,create-modal,hard,troubleshooting,teacher,create-modal,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[64],,1,0,0,0,0,0,0,0,1,1,0,1
+tch_hyb_009,teacher,toolbox,easy,navigation,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,"[70, 71]",,1,0,0,0,0,0,0,0,0,1,0,1
+tch_hyb_010,teacher,toolbox,easy,navigation,teacher,toolbox,easy,how_to,ClassIn-Teacher-Handbook.pdf,[71],,1,0,0,1,0,0,0,0,1,0,0,1
+tch_hyb_011,teacher,toolbox,easy,navigation,teacher,toolbox,easy,navigation,ClassIn-Teacher-Handbook.pdf,[71],,1,0,0,0,0,0,0,0,0,1,0,1
+tch_hyb_012,teacher,toolbox,easy,how_to,teacher,toolbox,medium,how_to,ClassIn-Teacher-Handbook.pdf,[71],,1,0,1,0,0,0,0,0,0,1,0,1
+tch_hyb_013,teacher,toolbox,medium,how_to,teacher,toolbox,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,"[70, 71]",,1,0,0,1,0,0,0,0,1,1,0,1
+tch_hyb_014,teacher,toolbox,medium,how_to,teacher,toolbox,medium,comparison,ClassIn-Teacher-Handbook.pdf,[71],,1,0,0,1,0,0,0,0,0,0,0,1
+tch_hyb_015,teacher,toolbox,medium,how_to,teacher,toolbox,hard,how_to,ClassIn-Teacher-Handbook.pdf,[71],,1,0,1,0,0,0,0,0,1,1,0,1
+tch_hyb_016,teacher,toolbox,medium,state_recognition,teacher,toolbox,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[71],,1,0,1,1,0,0,0,0,1,1,0,1
+tch_hyb_017,teacher,toolbox,medium,state_recognition,teacher,settings-modes,easy,how_to,ClassIn-Teacher-Handbook.pdf,"[70, 71]",,1,1,1,1,0,0,0,0,1,1,0,1
+tch_hyb_018,teacher,toolbox,hard,comparison,teacher,settings-modes,medium,navigation,ClassIn-Teacher-Handbook.pdf,"[70, 71]",,1,1,1,1,0,0,0,0,1,0,0,1
+tch_hyb_019,teacher,settings-modes,easy,how_to,teacher,settings-modes,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,"[70, 71]",,1,0,1,1,0,0,0,0,0,1,0,1
+tch_hyb_020,teacher,settings-modes,medium,navigation,teacher,settings-modes,hard,how_to,ClassIn-Teacher-Handbook.pdf,"[70, 71]",,1,0,1,1,0,0,0,0,1,1,0,1
+tch_hyb_021,teacher,settings-modes,medium,state_recognition,teacher,settings-modes,hard,constraint_rule,ClassIn-Teacher-Handbook.pdf,"[70, 71]",,1,0,1,1,0,0,0,0,1,1,0,1
+tch_hyb_022,teacher,settings-modes,medium,how_to,teacher,role-state,medium,state_recognition,ClassIn-Teacher-Handbook.pdf,"[14, 15, 16, 17]",,1,1,0,1,0,0,0,0,1,0,0,1
+tch_hyb_023,teacher,settings-modes,hard,comparison,teacher,role-state,hard,role_permission,ClassIn-Teacher-Handbook.pdf,"[14, 15, 16]",,1,1,0,1,0,0,0,0,1,0,0,1
+tch_hyb_024,teacher,settings-modes,hard,constraint_rule,teacher,role-state,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,[16],,1,1,0,1,0,0,0,0,1,1,0,1
+tch_hyb_025,teacher,role-state,medium,state_recognition,teacher,platform-limit,medium,constraint_rule,ClassIn-Teacher-Handbook.pdf,"[20, 21]",,1,1,0,1,0,0,0,0,1,1,0,1
+tch_hyb_026,teacher,role-state,hard,role_permission,teacher,platform-limit,hard,troubleshooting,ClassIn-Teacher-Handbook.pdf,"[25, 26]",,1,1,0,1,0,0,0,0,1,1,0,1
+tch_hyb_027,teacher,role-state,hard,troubleshooting,teacher,platform-limit,hard,comparison,ClassIn-Teacher-Handbook.pdf,"[6, 7, 8, 9]",,1,1,0,1,0,0,0,0,1,1,0,1
+tch_hyb_028,teacher,platform-limit,medium,constraint_rule,teacher,create-modal,medium,how_to,ClassIn-Teacher-Handbook.pdf,[65],,1,1,0,1,0,0,0,0,1,1,0,1
+tch_hyb_029,teacher,platform-limit,hard,troubleshooting,teacher,settings-nav,easy,navigation,ClassIn-Teacher-Handbook.pdf,"[17, 18]",,1,1,1,1,0,0,0,0,1,1,0,1
+tch_hyb_030,teacher,platform-limit,hard,comparison,teacher,role-state,hard,how_to,ClassIn-Teacher-Handbook.pdf,"[35, 36]",,1,1,0,1,0,0,0,0,1,1,0,1

@@ -1,0 +1,13 @@
+check_name,status,details
+total_records,PASS,total_records=50
+jsonl_valid,PASS,All 50 records are valid JSON
+unique_ids,PASS,unique_ids=50/50
+context_type_all_hybrid_ui,PASS,hybrid_ui=50/50
+requires_ui_all_true,PASS,requires_ui_true=50/50
+role_distribution,PASS,"student=20, teacher=30"
+review_status_all_reviewed,PASS,review_status=reviewed for 50/50
+duplicate_exact_question,PASS,duplicate_questions=0
+duplicate_exact_reference_answer,PASS,duplicate_answers=0
+difficulty_distribution,PASS,"easy=13, medium=22, hard=15"
+source_pdf_values,PASS,"ClassIn-Student-Handbook.pdf=20, ClassIn-Teacher-Handbook.pdf=30"
+missing_required_fields,PASS,missing_fields=0
